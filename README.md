@@ -13,10 +13,6 @@ Vakalatnama
 Lease Agreement
 Supports different document subtypes and customizable inputs for each document type.
 Installation
-Clone the repository:
-
-git clone https://github.com/your-username/legal-document-generator.git
-Change to the project directory: cd legal-document-generator
 
 Install the required dependencies: pip install -r requirements.txt
 
