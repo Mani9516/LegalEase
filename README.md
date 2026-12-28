@@ -4,8 +4,6 @@ Legal Document Generator
 
 A Streamlit app that creates sample drafts of common legal documents in Indian draft format.
 
-Live demo: https://legal-document-generator-mani9516s-projects.vercel.app
-
 These are sample drafts, not legal advice. Have a lawyer review any document before you sign, file or rely on it. Stamp duty, witness, notarisation or registration requirements may apply.
 
 Documents
